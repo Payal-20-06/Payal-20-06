@@ -23,23 +23,6 @@ India · Open to software engineering and AI/ML internship opportunities
 
 [About](#about) · [Projects](#featured-projects) · [Stack](#technology-toolkit) · [Activity](#github-activity) · [Portfolio](https://portfolio-xi-one-26.vercel.app) · [Connect](#lets-connect)
 
-</div>
-
-## About
-
-<img src="assets/coding-illustration.png" width="280" align="right" alt="Payal coding illustration" />
-
-I’m **Payal Maina**, a B.Tech CSE (Data Science) student at **Oriental Institute of Science & Technology, Bhopal**. I enjoy turning practical problems into useful software, with a current focus on Python backend development, FastAPI, AI-enabled applications, and machine learning.
-
-- 🎓 **Education:** B.Tech CSE (Data Science)
-- 🐍 **Backend focus:** Python, FastAPI, APIs, PostgreSQL, Redis, and service design
-- 🤖 **AI/ML focus:** Applied machine learning, RAG, LangChain, LangGraph, and data-driven applications
-- 🧩 **Problem solving:** LeetCode · contest rating 1667
-- 🌱 **Open source:** GirlScript Summer of Code 2026 contributor, including work on AegisAI and EpiWatch
-- 🎯 **Seeking:** Software engineering and AI/ML internship opportunities
-
-I learn by taking ideas from problem definition to working prototypes, then improving them through feedback, testing, and iteration.
-
 ## Developer Journey
 
 My foundation is built across **Java and DSA**, **Python and machine learning**, and **React-based web development**. I’m especially interested in backend systems that connect reliable APIs with intelligent, accessible user experiences.
