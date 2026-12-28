@@ -33,7 +33,7 @@ My foundation is built across **Java and DSA**, **Python and machine learning**,
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,java,react,js,html,css,postgres,redis,git,github,docker&perline=6" alt="Python, FastAPI, Java, React, JavaScript, HTML, CSS, PostgreSQL, Redis, Git, GitHub, and Docker" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,java,react,nextjs,typescript,js,html,css,postgres,redis,aws,git,github,docker&perline=8" alt="Python, FastAPI, Django, Java, React, Next.js, TypeScript, JavaScript, HTML, CSS, PostgreSQL, Redis, AWS, Git, GitHub, and Docker" />
 
 <br /><br />
 
@@ -43,7 +43,9 @@ My foundation is built across **Java and DSA**, **Python and machine learning**,
 
 </div>
 
-**Also working with:** Scikit-learn · Pandas · LangChain · LangGraph · RAG · ChromaDB · Celery
+**AI & data:** Scikit-learn · Pandas · LangChain · LangGraph · RAG · vector search (ChromaDB, Pinecone) · LLM tool orchestration · Pydantic · STAC<br />
+**Backend & infrastructure:** Django · FastAPI · REST APIs · MCP · PostgreSQL / pgvector · Redis · Celery · Docker · Server-Sent Events<br />
+**Cloud & deployment:** AWS Amplify · EC2 · S3 · Lambda · Railway · GitHub Actions
 
 ## Featured Projects
 
@@ -51,28 +53,49 @@ My foundation is built across **Java and DSA**, **Python and machine learning**,
   <tr>
     <td width="50%" valign="top">
       <h3>🔬 <a href="https://github.com/Payal-20-06/Syntrix">Syntrix</a></h3>
-      <p>AI-powered research assistant for web research, document analysis, and evidence-based answers.</p>
-      <p><strong>Stack:</strong> Python · FastAPI · LangGraph · RAG · ChromaDB · Redis · Celery · Docker</p>
-      <a href="https://syntrix-smoky.vercel.app">View live app →</a>
+      <p>AI research workspace for live web research, document analysis, semantic memory, and cited answers.</p>
+      <p><strong>Stack:</strong> Next.js · TypeScript · FastAPI · LangGraph · PostgreSQL · Redis · Pinecone / Chroma</p>
+      <a href="https://researchstudiosyntrix.up.railway.app/">View live app →</a>
     </td>
+    <td width="50%" valign="top">
+      <h3>💬 <a href="https://github.com/Payal-20-06/customer-support-agent">Supportly AI</a></h3>
+      <p>Order-aware customer support agent grounded in store policy, with live order context and human handoff.</p>
+      <p><strong>Stack:</strong> Django · RAG · MCP · PostgreSQL / pgvector · Redis · Celery · Docker</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤝 <a href="https://github.com/Payal-20-06/WarmthLink">WarmthLink</a></h3>
+      <p>Winter-relief platform connecting community requests with NGO inventory, donors, and volunteer deliveries.</p>
+      <p><strong>Stack:</strong> React · TypeScript · FastAPI · PostgreSQL · AWS Amplify · EC2 · S3 · Lambda</p>
+      <a href="https://warmth.amplify.app/">View live app →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗺️ <a href="https://github.com/Payal-20-06/Geopilot">GeoPilot</a></h3>
+      <p>Evidence-grounded geospatial dataset selection with suitability checks, safe abstention, and minimal MCP retrieval.</p>
+      <p><strong>Stack:</strong> Python · Pydantic · STAC · CoRE Stack MCP · Ollama · pytest</p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🔗 <a href="https://github.com/Payal-20-06/LinkFlow-">LinkFlow</a></h3>
       <p>URL-shortening platform with authentication, link management, and click analytics.</p>
       <p><strong>Stack:</strong> FastAPI · React · PostgreSQL</p>
       <a href="https://linkflow-app-one.vercel.app">View live app →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🏦 <a href="https://github.com/Payal-20-06/CreditWise-Loan-Approval-System">CreditWise Loan Approval System</a></h3>
       <p>Machine-learning application that predicts loan approval from applicant information.</p>
       <p><strong>Stack:</strong> Python · Scikit-learn · Streamlit</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🍳 <a href="https://github.com/Payal-20-06/RecipeAgent">RecipeAgent</a></h3>
       <p>AI recipe assistant that suggests suitable recipes based on the food being explored.</p>
       <p><strong>Stack:</strong> Python · LangChain</p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
