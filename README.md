@@ -61,6 +61,7 @@ My foundation is built across **Java and DSA**, **Python and machine learning**,
       <h3>💬 <a href="https://github.com/Payal-20-06/customer-support-agent">Supportly AI</a></h3>
       <p>Order-aware customer support agent grounded in store policy, with live order context and human handoff.</p>
       <p><strong>Stack:</strong> Django · RAG · MCP · PostgreSQL / pgvector · Redis · Celery · Docker</p>
+      <a href="https://customer-support-agent-khb5.onrender.com/">View live app →</a>
     </td>
   </tr>
   <tr>
